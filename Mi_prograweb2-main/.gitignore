@@ -1,8 +1,5 @@
 # Project .gitignore for Mi_prograweb2-main
 # Generated for Node + React monorepo with server and client folders
-# Ignore complete backend and frontend code
-server/
-client/
 # Dependency directories
 node_modules/
 server/node_modules/
